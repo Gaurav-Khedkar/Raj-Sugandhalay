@@ -5,8 +5,8 @@
  */
 
 export const WHATSAPP_NUMBER = '91XXXXXXXXXX';
-export const GOOGLE_MAPS_EMBED_URL = 'YOUR_MAPS_EMBED_URL';
-export const BUSINESS_ADDRESS = 'YOUR_BUSINESS_ADDRESS';
+export const GOOGLE_MAPS_EMBED_URL = 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3715.6041285006445!2d74.23931767504128!3d21.36610458036889!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bdf0900455b87e7%3A0x843a0350e7d94b83!2sRaj%20sugandhalay!5e0!3m2!1sen!2sin!4v1796597501284!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin';
+export const BUSINESS_ADDRESS = 'Juni Bhoi Galli, Nandurbar';
 
 export const SITE_CONFIG = {
   brandName: 'RAJ SUGANDHALAY',
@@ -18,7 +18,7 @@ export const SITE_CONFIG = {
   locationNote: 'Flagship Fragrance House & Wholesale Counter',
   mapsEmbedUrl: GOOGLE_MAPS_EMBED_URL,
   mapsDirectionsQuery:
-    BUSINESS_ADDRESS !== 'YOUR_BUSINESS_ADDRESS'
+    BUSINESS_ADDRESS !== 'Juni Bhoi Galli, Nandurbar'
       ? BUSINESS_ADDRESS
       : 'Raj Sugandhalay Agarbatti Store India',
   openingHours: [

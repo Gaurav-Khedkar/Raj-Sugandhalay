@@ -1,0 +1,8 @@
+{
+  "name": "Raj Sugandhalay",
+  "description": "Luxury Indian agarbatti, dhoop sticks, and sacred home fragrances handcrafted for peace, purity, and timeless devotion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

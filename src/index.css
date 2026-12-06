@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-royal-brown: #1A110B;
+  --color-royal-umber: #261A12;
+  --color-champagne: #C8A252;
+  --color-champagne-light: #DFC27E;
+  --color-champagne-deep: #8C6820;
+  --color-ivory: #FAF6F0;
+  --color-sandalwood: #F2EAE0;
+  --color-charcoal: #1E1916;
+  --color-saffron: #C86D2A;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-ivory);
+    color: var(--color-charcoal);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+  }
+}
+
+.font-display {
+  font-family: var(--font-serif);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Smooth 3D perspective for product cards */
+.perspective-card {
+  perspective: 1100px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+/* Subtle luxury golden shimmer divider */
+.gold-hairline {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(200, 162, 82, 0.55) 50%,
+    transparent 100%
+  );
+}
+
+/* Accessible focus styles */
+:focus-visible {
+  outline: 2px solid #C8A252;
+  outline-offset: 2px;
+}
+
+/* Respect user reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
